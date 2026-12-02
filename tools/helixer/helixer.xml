@@ -92,8 +92,8 @@
             <param argument="--edge-threshold" type="float" min="0" max="1" value="0.1" label="Edge threshold" help="This threshold specifies the genic score which defines the start / end boundaries of each candidate region"/>
             <param argument="--peak-threshold" type="float" min="0" max="1" value="0.8" label="Peak threshold" help="This threshold specifies the minimum peak genic score required to accept the candidate region"/>
             <param argument="--min-coding-length" type="integer"  min="0" value="60" label="Minimum coding length"/>
-            <param argument="--min-intron-length" type="integer"  min="0" value="50" label="Minimum intron length in bp for U2-type introns (GT-AG and GC-AG, also covers U12-type GT-AG introns)" help="Values below 2 act as 2"/>
-            <param argument="--min-intron-length-u12" type="integer"  min="0" value="30" label="Minimum intron length in bp for U12-type AT-AC introns" help="Values below 2 act as 2. Setting it to the same value as --min-intron-length is a reasonable choice."/>
+            <param argument="--min-intron-length" type="integer"  min="2" value="50" label="Minimum intron length in bp for U2-type introns" help="GT-AG and GC-AG, also covers U12-type GT-AG introns"/>
+            <param argument="--min-intron-length-u12" type="integer"  min="2" value="30" label="Minimum intron length in bp for U12-type AT-AC introns" help="Setting it to the same value as --min-intron-length is a reasonable choice."/>
         </section>
 
         <param name="subsequence_length" type="text" label="Subsequence length: how much of the genome the Neural Network can see at once" help="If you do not want to keep the default value, please enter the new value. Default values are 21384 for fungi, 106920 for land plant, and 213840 for vertebrates and invertebrates"/>
