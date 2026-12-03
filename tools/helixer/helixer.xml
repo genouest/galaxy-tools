@@ -64,7 +64,6 @@
             #if $write_by:
                 --write-by $write_by
             #end if
-        
     ]]></command>
 
     <inputs>
